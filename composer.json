@@ -1,0 +1,20 @@
+{
+    "name": "tugas/skincare-stock-manager",
+    "description": "Web console for managing skincare product stock & sales (S3) and store branches (EC2), via LocalStack",
+    "require": {
+        "php": ">=7.2.5",
+        "aws/aws-sdk-php": "3.316.5"
+    },
+    "config": {
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "includes/"
+        }
+    }
+}
